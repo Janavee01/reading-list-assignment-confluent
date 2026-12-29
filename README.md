@@ -36,3 +36,19 @@ DATABASE_URL="postgres://user:password@host/db?sslmode=require" npm start
 | `GET /api/books` | | all books |
 | `POST /api/books` | `{ "title", "author" }` | the new book, or 400 with a message |
 | `PATCH /api/books/:id` | `{ "read": true }` | the updated book, or 404 |
+<<<<<<< HEAD
+=======
+
+## What I would do next
+
+1. User Accounts:- So that each person has their own list and their books can be filtered or updated via their user_id.
+2. Edit a book's title or author, with an undo for deleting.
+3. Run the API tests against Postgres too, and add browser tests, both in CI.
+4. Warn about duplicate books, and add search and sorting.
+5. Rate limiting:- Since the live link is public, i would limit the changes per visitor with express-rate-limit and cap the list's total size. 
+6. Download feature, notes feature so that u write a short note and quotes you liked in that book.
+
+## What I used
+
+Express, node-postgres, and Node's built-in test runner.
+>>>>>>> 04fadcc (final commit)
