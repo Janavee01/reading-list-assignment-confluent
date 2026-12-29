@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reading list</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Reading list</h1>
+    <p class="intro">Books you want to read.</p>
+
+    <form id="add-form" novalidate>
+      <label>Title
+        <input id="title" name="title" maxlength="200" autocomplete="off">
+      </label>
+      <label><span>Author <span class="hint">(optional)</span></span>
+        <input id="author" name="author" maxlength="200" autocomplete="off">
+      </label>
+      <button type="submit">Add book</button>
+    </form>
+
+    <p id="message" role="alert" hidden></p>
+
+    <div class="filters" role="group" aria-label="Which books to show">
+      <button type="button" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" data-filter="unread" aria-pressed="false">Unread</button>
+    </div>
+
+    <p id="status" aria-live="polite">Loading your books…</p>
+    <ul id="books"></ul>
+  </main>
+  <script src="app.js" type="module"></script>
+</body>
+</html>
